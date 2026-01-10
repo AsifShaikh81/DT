@@ -13,6 +13,7 @@ Tailwind CSS
 JavaScript (ES6+)
 
 📂 Folder Structure
+```
 The JSON data is stored locally inside the public folder:
 public/DT.json
 src/
@@ -25,6 +26,7 @@ src/
  │    └── MainContent.jsx
  ├── App.jsx
  └── main.jsx
+ ```
 
 🎨 Features Implemented
 
