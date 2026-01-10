@@ -13,8 +13,9 @@ Tailwind CSS
 JavaScript (ES6+)
 
 📂 Folder Structure
-The JSON data is stored locally inside the public folder:
-public/DT.json
+public/
+ └── DT.json
+
 src/
  ├── components/
  │    ├── Navbar.jsx
