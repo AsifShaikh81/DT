@@ -85,5 +85,9 @@ Dynamically render:
 ✔ Reusable components
 ✔ Clean and readable code structure
 
+```md
+### 👨‍💻 Author
+Asif Shaikh
+```
 
 
