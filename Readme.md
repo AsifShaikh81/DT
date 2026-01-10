@@ -1,21 +1,28 @@
-#Deep Thought 
+# Deep Thought – Frontend Challenge
 
-📘Task 1 – Static UI Implementation
+## 📘 Task 1 – Static UI Implementation
 
-📌 Objective:
-To build the static user interface for the Deep Thought Frontend Challenge based on the provided design, without any dynamic data rendering.
+### 📌 Objective
+To build the static user interface for the **Deep Thought Frontend Challenge** based on the provided design,.
 
-🛠 Tech Stack
+---
 
-React.js
-Vite
-Tailwind CSS
-JavaScript (ES6+)
+### 🛠 Tech Stack
+- React.js  
+- Vite  
+- Tailwind CSS  
+- JavaScript(ES6+)
 
-📂 Folder Structure
-```
-The JSON data is stored locally inside the public folder:
-public/DT.json
+---
+
+### 📂 Folder Structure
+
+The JSON data is stored locally inside the `public` folder.
+
+```plaintext
+public/
+ └── DT.json
+
 src/
  ├── components/
  │    ├── Navbar.jsx
@@ -26,49 +33,57 @@ src/
  │    └── MainContent.jsx
  ├── App.jsx
  └── main.jsx
- ```
+```
+## 🎨 Features Implemented
 
-🎨 Features Implemented
+- Navbar with proper layout  
+- Left-side **Journey Board**  
+- Right-side **Notes Board**
 
-Navbar with proper layout
-Left-side Journey Board
-Right-side Notes Board
+### 🧩 Main Content Area
+- Header with **Submit Task** button  
+- Explore box section  
+- 4 Asset cards  
+- Reusable **AssetCard** component  
 
-Main content area with:
-*Header and submit button
-*Explore box
-*4 Asset cards
-*Reusable AssetCard component
+- UI developed based on the provided reference design  
+- Fully responsive layout using **Tailwind CSS**
 
-UI based on provided reference
-Fully responsive layout using Tailwind CSS
---------------------------------------Task 2---------------------------------------------------
-📘Task 2 – Dynamic Functionality using JSON
+---
 
-📌 Objective
-To dynamically render task assets using the JSON file, based on the structure created in Task 1.
+## 📘 Task 2 – Dynamic Functionality using JSON
 
+### 📌 Objective
+To dynamically render task assets using the JSON file, based on the structure created in **Task 1**.
 
-The JSON data is stored locally inside the public folder:
+---
+
+### 📄 JSON Source
+The JSON data is stored locally inside the `public` folder:
+
+```plaintext
 public/DT.json
+```
 
-🔄Dynamic Logic Implemented
+## 🔄Dynamic Logic Implemented
 
 *Fetch JSON data using async/await
-*Extract the first task from the tasks array
 
 Dynamically render:
-*Asset title
-*Asset description
-*YouTube iframe using JSON data
+- Asset title
+- Asset description
+- YouTube iframe using JSON data
 
-🖥 Rendered Output:
+## 🖥Rendered Output:
 
-*Video asset rendered inside reusable AssetCard
-*Loading state while fetching data
+- Video asset rendered inside reusable AssetCard
+- Loading state while fetching data
 
-✅ Requirements Covered
+## ✅ Requirements Covered
 ✔Created Ui
 ✔ Dynamic rendering 
 ✔ Reusable components
 ✔ Clean and readable code structure
+
+
+
